@@ -1,0 +1,1078 @@
+{
+    "store": "Blinkit",
+    "catalog_version": "2026-03-14",
+    "categories": [
+        "puja_essentials",
+        "diwali_decorations",
+        "diwali_sweets_snacks",
+        "breakfast",
+        "dairy",
+        "beverages",
+        "travel_essentials",
+        "personal_care",
+        "snacks_packaged"
+    ],
+    "products": [
+        {
+            "id": "puja_001",
+            "name": "Cycle Pure Agarbatti (Pack of 2)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "incense",
+                "agarbatti",
+                "fragrance"
+            ],
+            "price": 99,
+            "unit": "2 packs",
+            "image_hint": "agarbatti_pack",
+            "popularity": 9
+        },
+        {
+            "id": "puja_002",
+            "name": "Mangaldeep Camphor Tablets (50g)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "camphor",
+                "kapoor",
+                "aarti"
+            ],
+            "price": 55,
+            "unit": "50g",
+            "image_hint": "camphor_box",
+            "popularity": 9
+        },
+        {
+            "id": "puja_003",
+            "name": "Cotton Wicks / Batti (Pack of 100)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "wicks",
+                "batti",
+                "diya"
+            ],
+            "price": 30,
+            "unit": "100 pcs",
+            "image_hint": "cotton_wicks",
+            "popularity": 8
+        },
+        {
+            "id": "puja_004",
+            "name": "Hawan Samagri (200g)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "hawan",
+                "ritual"
+            ],
+            "price": 75,
+            "unit": "200g",
+            "image_hint": "hawan_samagri",
+            "popularity": 7
+        },
+        {
+            "id": "puja_005",
+            "name": "Kumkum & Turmeric Combo Pack",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "kumkum",
+                "turmeric",
+                "haldi",
+                "sindoor"
+            ],
+            "price": 40,
+            "unit": "1 combo",
+            "image_hint": "kumkum_haldi",
+            "popularity": 8
+        },
+        {
+            "id": "puja_006",
+            "name": "Brass Diya Set (Pack of 4)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "diya",
+                "brass",
+                "lamp",
+                "deepak"
+            ],
+            "price": 199,
+            "unit": "4 pcs",
+            "image_hint": "brass_diya",
+            "popularity": 9
+        },
+        {
+            "id": "puja_007",
+            "name": "Matchbox - Ship Brand (Pack of 10)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "matchstick",
+                "matchbox",
+                "fire"
+            ],
+            "price": 35,
+            "unit": "10 boxes",
+            "image_hint": "matchbox",
+            "popularity": 7
+        },
+        {
+            "id": "puja_008",
+            "name": "Ghee Diya Oil / Pooja Oil (500ml)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "ghee",
+                "oil",
+                "diya",
+                "lamp_oil"
+            ],
+            "price": 120,
+            "unit": "500ml",
+            "image_hint": "pooja_oil",
+            "popularity": 8
+        },
+        {
+            "id": "puja_009",
+            "name": "Roli Chawal Akshat Pack",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "roli",
+                "chawal",
+                "rice",
+                "tilak"
+            ],
+            "price": 25,
+            "unit": "1 pack",
+            "image_hint": "roli_chawal",
+            "popularity": 7
+        },
+        {
+            "id": "puja_010",
+            "name": "Marigold Garland / Flower Mala (Artificial)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "garland",
+                "mala",
+                "flower",
+                "marigold",
+                "decoration"
+            ],
+            "price": 89,
+            "unit": "2 pcs",
+            "image_hint": "marigold_garland",
+            "popularity": 8
+        },
+        {
+            "id": "puja_011",
+            "name": "Puja Thali Set (Steel)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "thali",
+                "plate",
+                "aarti"
+            ],
+            "price": 249,
+            "unit": "1 set",
+            "image_hint": "puja_thali",
+            "popularity": 7
+        },
+        {
+            "id": "puja_012",
+            "name": "Dhoop Sticks - Zed Black (Pack of 20)",
+            "category": "puja_essentials",
+            "tags": [
+                "diwali",
+                "puja",
+                "dhoop",
+                "incense",
+                "fragrance"
+            ],
+            "price": 65,
+            "unit": "20 sticks",
+            "image_hint": "dhoop_sticks",
+            "popularity": 7
+        },
+        {
+            "id": "deco_001",
+            "name": "Rangoli Sticker (Floor Decoration)",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "rangoli",
+                "sticker",
+                "floor"
+            ],
+            "price": 149,
+            "unit": "1 pc",
+            "image_hint": "rangoli_sticker",
+            "popularity": 9
+        },
+        {
+            "id": "deco_002",
+            "name": "LED String Lights - Warm White (10m)",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "lights",
+                "LED",
+                "string",
+                "fairy"
+            ],
+            "price": 249,
+            "unit": "10 meters",
+            "image_hint": "led_lights",
+            "popularity": 9
+        },
+        {
+            "id": "deco_003",
+            "name": "Decorative Tealight Candles (Pack of 12)",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "candle",
+                "tealight",
+                "ambiance"
+            ],
+            "price": 149,
+            "unit": "12 pcs",
+            "image_hint": "tealight_candles",
+            "popularity": 8
+        },
+        {
+            "id": "deco_004",
+            "name": "Paper Lantern / Akash Kandil",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "lantern",
+                "kandil",
+                "hanging"
+            ],
+            "price": 199,
+            "unit": "1 pc",
+            "image_hint": "paper_lantern",
+            "popularity": 8
+        },
+        {
+            "id": "deco_005",
+            "name": "Door Toran / Hanging (Mango Leaves Style)",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "toran",
+                "door",
+                "hanging",
+                "entrance"
+            ],
+            "price": 129,
+            "unit": "1 pc",
+            "image_hint": "toran_hanging",
+            "popularity": 7
+        },
+        {
+            "id": "deco_006",
+            "name": "Floating Candles (Pack of 6)",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "candle",
+                "floating",
+                "water"
+            ],
+            "price": 179,
+            "unit": "6 pcs",
+            "image_hint": "floating_candles",
+            "popularity": 7
+        },
+        {
+            "id": "deco_007",
+            "name": "Colorful Clay Diyas (Pack of 12)",
+            "category": "diwali_decorations",
+            "tags": [
+                "diwali",
+                "decorative",
+                "diya",
+                "clay",
+                "painted",
+                "traditional"
+            ],
+            "price": 99,
+            "unit": "12 pcs",
+            "image_hint": "clay_diyas",
+            "popularity": 9
+        },
+        {
+            "id": "sweet_001",
+            "name": "Haldiram's Soan Papdi (500g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "sweet",
+                "soan_papdi",
+                "mithai",
+                "gift"
+            ],
+            "price": 175,
+            "unit": "500g",
+            "image_hint": "soan_papdi",
+            "popularity": 9
+        },
+        {
+            "id": "sweet_002",
+            "name": "Haldiram's Kaju Katli (400g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "sweet",
+                "kaju_katli",
+                "mithai",
+                "premium"
+            ],
+            "price": 350,
+            "unit": "400g",
+            "image_hint": "kaju_katli",
+            "popularity": 10
+        },
+        {
+            "id": "sweet_003",
+            "name": "Haldiram's Rasgulla Tin (1kg)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "sweet",
+                "rasgulla",
+                "mithai"
+            ],
+            "price": 225,
+            "unit": "1kg",
+            "image_hint": "rasgulla_tin",
+            "popularity": 8
+        },
+        {
+            "id": "sweet_004",
+            "name": "Haldiram's Namkeen - Aloo Bhujia (400g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "snack",
+                "namkeen",
+                "bhujia",
+                "savory"
+            ],
+            "price": 120,
+            "unit": "400g",
+            "image_hint": "aloo_bhujia",
+            "popularity": 9
+        },
+        {
+            "id": "sweet_005",
+            "name": "Bikaji Murukku / Chakli (400g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "snack",
+                "murukku",
+                "chakli",
+                "savory",
+                "south_indian"
+            ],
+            "price": 110,
+            "unit": "400g",
+            "image_hint": "murukku",
+            "popularity": 8
+        },
+        {
+            "id": "sweet_006",
+            "name": "Haldiram's Mini Samosa (200g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "snack",
+                "samosa",
+                "savory"
+            ],
+            "price": 85,
+            "unit": "200g",
+            "image_hint": "mini_samosa",
+            "popularity": 7
+        },
+        {
+            "id": "sweet_007",
+            "name": "Dry Fruits Mix Gift Pack (250g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "dry_fruits",
+                "gift",
+                "premium",
+                "nuts",
+                "almonds",
+                "cashew"
+            ],
+            "price": 399,
+            "unit": "250g",
+            "image_hint": "dry_fruits_box",
+            "popularity": 9
+        },
+        {
+            "id": "sweet_008",
+            "name": "Haldiram's Gulab Jamun Tin (1kg)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "sweet",
+                "gulab_jamun",
+                "mithai"
+            ],
+            "price": 199,
+            "unit": "1kg",
+            "image_hint": "gulab_jamun",
+            "popularity": 8
+        },
+        {
+            "id": "sweet_009",
+            "name": "Cadbury Celebrations Gift Pack",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "chocolate",
+                "gift",
+                "celebrations",
+                "cadbury"
+            ],
+            "price": 299,
+            "unit": "1 pack",
+            "image_hint": "celebrations_box",
+            "popularity": 9
+        },
+        {
+            "id": "sweet_010",
+            "name": "Bikaji Mixture / Chivda (400g)",
+            "category": "diwali_sweets_snacks",
+            "tags": [
+                "diwali",
+                "food",
+                "snack",
+                "mixture",
+                "chivda",
+                "namkeen"
+            ],
+            "price": 99,
+            "unit": "400g",
+            "image_hint": "mixture_chivda",
+            "popularity": 8
+        },
+        {
+            "id": "bfast_001",
+            "name": "Amul Taaza Milk (1L)",
+            "category": "dairy",
+            "tags": [
+                "breakfast",
+                "milk",
+                "dairy",
+                "daily",
+                "essential"
+            ],
+            "price": 66,
+            "unit": "1 litre",
+            "image_hint": "amul_milk",
+            "popularity": 10
+        },
+        {
+            "id": "bfast_002",
+            "name": "Amul Butter (100g)",
+            "category": "dairy",
+            "tags": [
+                "breakfast",
+                "butter",
+                "dairy",
+                "bread_spread"
+            ],
+            "price": 56,
+            "unit": "100g",
+            "image_hint": "amul_butter",
+            "popularity": 9
+        },
+        {
+            "id": "bfast_003",
+            "name": "Britannia Whole Wheat Bread",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "bread",
+                "wheat",
+                "toast",
+                "daily"
+            ],
+            "price": 45,
+            "unit": "400g",
+            "image_hint": "wheat_bread",
+            "popularity": 10
+        },
+        {
+            "id": "bfast_004",
+            "name": "Kellogg's Corn Flakes (475g)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "cereal",
+                "cornflakes",
+                "quick"
+            ],
+            "price": 199,
+            "unit": "475g",
+            "image_hint": "cornflakes_box",
+            "popularity": 8
+        },
+        {
+            "id": "bfast_005",
+            "name": "Eggs - White (Pack of 6)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "eggs",
+                "protein",
+                "daily",
+                "essential"
+            ],
+            "price": 48,
+            "unit": "6 pcs",
+            "image_hint": "eggs_tray",
+            "popularity": 10
+        },
+        {
+            "id": "bfast_006",
+            "name": "Eggs - White (Pack of 12)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "eggs",
+                "protein",
+                "daily",
+                "essential",
+                "weekly"
+            ],
+            "price": 89,
+            "unit": "12 pcs",
+            "image_hint": "eggs_tray_12",
+            "popularity": 9
+        },
+        {
+            "id": "bfast_007",
+            "name": "Epigamia Greek Yogurt - Strawberry (90g)",
+            "category": "dairy",
+            "tags": [
+                "breakfast",
+                "yogurt",
+                "greek",
+                "healthy",
+                "protein"
+            ],
+            "price": 45,
+            "unit": "90g",
+            "image_hint": "greek_yogurt",
+            "popularity": 7
+        },
+        {
+            "id": "bfast_008",
+            "name": "Saffola Oats (1kg)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "oats",
+                "healthy",
+                "fiber",
+                "quick"
+            ],
+            "price": 175,
+            "unit": "1kg",
+            "image_hint": "saffola_oats",
+            "popularity": 8
+        },
+        {
+            "id": "bfast_009",
+            "name": "Kissan Mixed Fruit Jam (500g)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "jam",
+                "spread",
+                "fruit",
+                "bread_spread"
+            ],
+            "price": 135,
+            "unit": "500g",
+            "image_hint": "kissan_jam",
+            "popularity": 8
+        },
+        {
+            "id": "bfast_010",
+            "name": "Nescafe Classic Coffee (100g)",
+            "category": "beverages",
+            "tags": [
+                "breakfast",
+                "coffee",
+                "instant",
+                "beverage",
+                "morning"
+            ],
+            "price": 260,
+            "unit": "100g",
+            "image_hint": "nescafe_jar",
+            "popularity": 9
+        },
+        {
+            "id": "bfast_011",
+            "name": "Tata Tea Gold (500g)",
+            "category": "beverages",
+            "tags": [
+                "breakfast",
+                "tea",
+                "chai",
+                "beverage",
+                "morning",
+                "daily"
+            ],
+            "price": 285,
+            "unit": "500g",
+            "image_hint": "tata_tea",
+            "popularity": 9
+        },
+        {
+            "id": "bfast_012",
+            "name": "Sugar (1kg)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "sugar",
+                "daily",
+                "essential",
+                "tea",
+                "coffee"
+            ],
+            "price": 48,
+            "unit": "1kg",
+            "image_hint": "sugar_pack",
+            "popularity": 8
+        },
+        {
+            "id": "bfast_013",
+            "name": "MTR Upma Mix (200g)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "upma",
+                "instant",
+                "south_indian",
+                "quick"
+            ],
+            "price": 52,
+            "unit": "200g",
+            "image_hint": "mtr_upma",
+            "popularity": 7
+        },
+        {
+            "id": "bfast_014",
+            "name": "MTR Poha Mix (200g)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "poha",
+                "instant",
+                "quick",
+                "flattened_rice"
+            ],
+            "price": 52,
+            "unit": "200g",
+            "image_hint": "mtr_poha",
+            "popularity": 7
+        },
+        {
+            "id": "bfast_015",
+            "name": "Bananas (6 pcs)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "fruit",
+                "banana",
+                "healthy",
+                "energy",
+                "daily"
+            ],
+            "price": 45,
+            "unit": "6 pcs",
+            "image_hint": "bananas",
+            "popularity": 9
+        },
+        {
+            "id": "bfast_016",
+            "name": "Amul Cheese Slices (100g - 5 slices)",
+            "category": "dairy",
+            "tags": [
+                "breakfast",
+                "cheese",
+                "dairy",
+                "bread_topping",
+                "sandwich"
+            ],
+            "price": 75,
+            "unit": "5 slices",
+            "image_hint": "cheese_slices",
+            "popularity": 7
+        },
+        {
+            "id": "bfast_017",
+            "name": "Nutella Hazelnut Spread (290g)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "nutella",
+                "spread",
+                "chocolate",
+                "bread_spread"
+            ],
+            "price": 345,
+            "unit": "290g",
+            "image_hint": "nutella_jar",
+            "popularity": 7
+        },
+        {
+            "id": "bfast_018",
+            "name": "Parle-G Biscuits (Pack of 5)",
+            "category": "breakfast",
+            "tags": [
+                "breakfast",
+                "biscuit",
+                "tea_time",
+                "snack",
+                "daily"
+            ],
+            "price": 50,
+            "unit": "5 packs",
+            "image_hint": "parle_g",
+            "popularity": 8
+        },
+        {
+            "id": "travel_001",
+            "name": "Bisleri Water Bottle (1L × 6 Pack)",
+            "category": "travel_essentials",
+            "tags": [
+                "travel",
+                "water",
+                "bottle",
+                "hydration",
+                "essential"
+            ],
+            "price": 120,
+            "unit": "6 bottles",
+            "image_hint": "water_bottles",
+            "popularity": 10
+        },
+        {
+            "id": "travel_002",
+            "name": "Lays Classic Salted Chips (52g × 3)",
+            "category": "snacks_packaged",
+            "tags": [
+                "travel",
+                "snack",
+                "chips",
+                "lays",
+                "road_trip"
+            ],
+            "price": 60,
+            "unit": "3 packs",
+            "image_hint": "lays_chips",
+            "popularity": 9
+        },
+        {
+            "id": "travel_003",
+            "name": "Hide & Seek Biscuits (200g × 2)",
+            "category": "snacks_packaged",
+            "tags": [
+                "travel",
+                "snack",
+                "biscuit",
+                "chocolate",
+                "road_trip"
+            ],
+            "price": 80,
+            "unit": "2 packs",
+            "image_hint": "hide_seek",
+            "popularity": 8
+        },
+        {
+            "id": "travel_004",
+            "name": "Real Fruit Juice - Mixed Fruit (1L)",
+            "category": "beverages",
+            "tags": [
+                "travel",
+                "juice",
+                "fruit",
+                "beverage",
+                "refreshing"
+            ],
+            "price": 99,
+            "unit": "1 litre",
+            "image_hint": "real_juice",
+            "popularity": 8
+        },
+        {
+            "id": "travel_005",
+            "name": "Maggi Instant Noodles (Pack of 6)",
+            "category": "snacks_packaged",
+            "tags": [
+                "travel",
+                "snack",
+                "noodles",
+                "maggi",
+                "instant",
+                "quick_meal"
+            ],
+            "price": 84,
+            "unit": "6 packs",
+            "image_hint": "maggi_pack",
+            "popularity": 9
+        },
+        {
+            "id": "travel_006",
+            "name": "Colgate Toothpaste (50g Travel Pack)",
+            "category": "personal_care",
+            "tags": [
+                "travel",
+                "toothpaste",
+                "hygiene",
+                "essential",
+                "personal_care"
+            ],
+            "price": 42,
+            "unit": "50g",
+            "image_hint": "colgate_small",
+            "popularity": 8
+        },
+        {
+            "id": "travel_007",
+            "name": "Nivea Deo Roll-On (50ml)",
+            "category": "personal_care",
+            "tags": [
+                "travel",
+                "deodorant",
+                "personal_care",
+                "hygiene"
+            ],
+            "price": 189,
+            "unit": "50ml",
+            "image_hint": "nivea_deo",
+            "popularity": 7
+        },
+        {
+            "id": "travel_008",
+            "name": "Dove Shampoo Sachet (Pack of 16)",
+            "category": "personal_care",
+            "tags": [
+                "travel",
+                "shampoo",
+                "personal_care",
+                "sachet",
+                "hygiene"
+            ],
+            "price": 64,
+            "unit": "16 sachets",
+            "image_hint": "dove_sachets",
+            "popularity": 7
+        },
+        {
+            "id": "travel_009",
+            "name": "ORS Electrolyte Powder (Pack of 4)",
+            "category": "travel_essentials",
+            "tags": [
+                "travel",
+                "electrolyte",
+                "health",
+                "hydration",
+                "essential"
+            ],
+            "price": 56,
+            "unit": "4 sachets",
+            "image_hint": "ors_pack",
+            "popularity": 7
+        },
+        {
+            "id": "travel_010",
+            "name": "Wet Wipes - Dettol (25 sheets)",
+            "category": "personal_care",
+            "tags": [
+                "travel",
+                "wipes",
+                "hygiene",
+                "cleaning",
+                "essential",
+                "dettol"
+            ],
+            "price": 75,
+            "unit": "25 sheets",
+            "image_hint": "wet_wipes",
+            "popularity": 8
+        },
+        {
+            "id": "travel_011",
+            "name": "Trail Mix - Nuts & Berries (200g)",
+            "category": "snacks_packaged",
+            "tags": [
+                "travel",
+                "snack",
+                "nuts",
+                "dry_fruits",
+                "healthy",
+                "energy"
+            ],
+            "price": 249,
+            "unit": "200g",
+            "image_hint": "trail_mix",
+            "popularity": 7
+        },
+        {
+            "id": "travel_012",
+            "name": "Paper Tissues - Kleenex (Pack of 2)",
+            "category": "travel_essentials",
+            "tags": [
+                "travel",
+                "tissues",
+                "essential",
+                "hygiene"
+            ],
+            "price": 99,
+            "unit": "2 boxes",
+            "image_hint": "tissue_box",
+            "popularity": 7
+        },
+        {
+            "id": "travel_013",
+            "name": "Sunscreen - Lakme SPF 50 (50ml)",
+            "category": "personal_care",
+            "tags": [
+                "travel",
+                "sunscreen",
+                "personal_care",
+                "outdoor",
+                "skin"
+            ],
+            "price": 349,
+            "unit": "50ml",
+            "image_hint": "sunscreen",
+            "popularity": 7
+        },
+        {
+            "id": "travel_014",
+            "name": "Glucon-D Orange (500g)",
+            "category": "beverages",
+            "tags": [
+                "travel",
+                "energy",
+                "drink",
+                "glucose",
+                "hydration"
+            ],
+            "price": 138,
+            "unit": "500g",
+            "image_hint": "glucon_d",
+            "popularity": 7
+        },
+        {
+            "id": "travel_015",
+            "name": "Kurkure Masala Munch (90g × 3)",
+            "category": "snacks_packaged",
+            "tags": [
+                "travel",
+                "snack",
+                "kurkure",
+                "masala",
+                "road_trip"
+            ],
+            "price": 60,
+            "unit": "3 packs",
+            "image_hint": "kurkure",
+            "popularity": 8
+        },
+        {
+            "id": "travel_016",
+            "name": "Disprin Tablets (Strip of 10)",
+            "category": "travel_essentials",
+            "tags": [
+                "travel",
+                "medicine",
+                "headache",
+                "pain",
+                "essential",
+                "first_aid"
+            ],
+            "price": 18,
+            "unit": "10 tablets",
+            "image_hint": "disprin",
+            "popularity": 7
+        },
+        {
+            "id": "travel_017",
+            "name": "Band-Aid Adhesive Bandages (Pack of 10)",
+            "category": "travel_essentials",
+            "tags": [
+                "travel",
+                "bandage",
+                "first_aid",
+                "essential"
+            ],
+            "price": 45,
+            "unit": "10 pcs",
+            "image_hint": "bandaid",
+            "popularity": 6
+        },
+        {
+            "id": "travel_018",
+            "name": "Odomos Mosquito Repellent Cream (50g)",
+            "category": "travel_essentials",
+            "tags": [
+                "travel",
+                "mosquito",
+                "repellent",
+                "outdoor",
+                "essential"
+            ],
+            "price": 72,
+            "unit": "50g",
+            "image_hint": "odomos",
+            "popularity": 7
+        }
+    ]
+}

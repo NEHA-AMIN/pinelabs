@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Agentic Commerce Copilot",
+  "version": "1.0.0",
+  "description": "AI-powered shopping assistant that builds smart carts, finds best offers, and optimizes payments on Blinkit",
+  "permissions": ["activeTab", "storage"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.blinkit.com/*", "*://blinkit.com/*"],
+      "js": ["dialog.js", "content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "host_permissions": ["http://localhost:3001/*"]
+}
