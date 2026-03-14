@@ -48,7 +48,8 @@ npm run dev
 ## Pine Labs Integration
 - **Offer Engine** → `/api/affordability/v1/offer/discovery`
 - **Agent Toolkit** → `createOrder`, `getOrder`, `createRefund`
-- Set `USE_MOCK_PINELABS=false` and add real creds in `.env`
+- Set `USE_MOCK_PINELABS=false` and add real creds in `.env`/`.environment`
+- Set `PINE_LABS_CALLBACK_URL` to a publicly reachable endpoint (e.g. `https://your-domain.com/api/order/callback`)
 
 ## Team
 Pine Labs Playground AI Hackathon 2026

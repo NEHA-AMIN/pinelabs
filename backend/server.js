@@ -1,11 +1,16 @@
 /**
  * Agentic Commerce Copilot — Express Backend Server
  */
-require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const path = require('path');
 const fs = require('fs');
+const dotenv = require('dotenv');
+
+// Prefer a local `.environment` file when present (requested setup format),
+// then fall back to regular `.env` variables for compatibility.
+dotenv.config({ path: path.join(__dirname, '.environment') });
+dotenv.config();
 
 const intentRoute = require('./routes/intent');
 const refineRoute = require('./routes/refine');
