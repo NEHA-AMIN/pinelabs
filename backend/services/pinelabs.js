@@ -4,6 +4,12 @@
  */
 
 const USE_MOCK = process.env.USE_MOCK_PINELABS === 'true';
+const BASE_URL = process.env.PINE_LABS_BASE_URL || process.env.PINELABS_BASE_URL;
+const MERCHANT_ID = process.env.PINE_LABS_MERCHANT_ID || process.env.PINELABS_MERCHANT_ID;
+
+const CALLBACK_URL = process.env.PINE_LABS_CALLBACK_URL
+  || process.env.PINELABS_CALLBACK_URL
+  || 'http://localhost:3001/api/order/callback';
 
 // ============= OFFER DISCOVERY =============
 /**
@@ -15,23 +21,27 @@ async function discoverOffers(amount, cardBIN = null) {
 
   try {
     const token = await getAccessToken();
-    const response = await fetch(`${process.env.PINELABS_BASE_URL}/api/affordability/v1/offer/discovery`, {
+    const response = await fetch(`${BASE_URL}/api/affordability/v1/offer/discovery`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${token}`,
       },
       body: JSON.stringify({
-        merchant_id: process.env.PINELABS_MERCHANT_ID,
+        merchant_id: MERCHANT_ID,
         amount: Math.round(amount * 100), // Amount in paise
         currency: 'INR',
         card_bin: cardBIN,
       }),
     });
-    return await response.json();
+    const data = await response.json();
+    if (!response.ok) {
+      return { success: false, error: data?.message || data?.error || 'Offer discovery failed', raw: data };
+    }
+    return data;
   } catch (error) {
     console.error('❌ Pine Labs Offer Discovery error:', error.message);
-    return mockOfferDiscovery(amount);
+    return { success: false, error: error.message };
   }
 }
 
@@ -44,18 +54,20 @@ async function createOrder(orderData) {
 
   try {
     const token = await getAccessToken();
-    const response = await fetch(`${process.env.PINELABS_BASE_URL}/api/v2/orders`, {
+    const response = await fetch(`${BASE_URL}/api/v2/orders`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
         'Authorization': `Bearer ${token}`,
       },
       body: JSON.stringify({
-        merchant_id: process.env.PINELABS_MERCHANT_ID,
+        merchant_id: MERCHANT_ID,
         amount: Math.round(orderData.amount * 100),
         currency: 'INR',
         description: orderData.description || 'Agentic Commerce Copilot Order',
-        callback_url: orderData.callbackUrl || 'http://localhost:3001/webhook/pinelabs',
+        // We intentionally centralize callback URL so hosted checkout always returns
+        // to a valid endpoint that we control and can verify/log.
+        callback_url: orderData.callbackUrl || CALLBACK_URL,
         line_items: orderData.items?.map(item => ({
           name: item.name,
           quantity: item.quantity,
@@ -64,10 +76,14 @@ async function createOrder(orderData) {
         })),
       }),
     });
-    return await response.json();
+    const data = await response.json();
+    if (!response.ok) {
+      return { success: false, error: data?.message || data?.error || 'Order creation failed', raw: data };
+    }
+    return data;
   } catch (error) {
     console.error('❌ Pine Labs Create Order error:', error.message);
-    return mockCreateOrder(orderData);
+    return { success: false, error: error.message };
   }
 }
 
@@ -77,10 +93,14 @@ async function getOrder(orderId) {
 
   try {
     const token = await getAccessToken();
-    const response = await fetch(`${process.env.PINELABS_BASE_URL}/api/v2/orders/${orderId}`, {
+    const response = await fetch(`${BASE_URL}/api/v2/orders/${orderId}`, {
       headers: { 'Authorization': `Bearer ${token}` },
     });
-    return await response.json();
+    const data = await response.json();
+    if (!response.ok) {
+      return { success: false, error: data?.message || data?.error || 'Get order failed', raw: data };
+    }
+    return data;
   } catch (error) {
     console.error('❌ Pine Labs Get Order error:', error.message);
     return { orderId, status: 'ERROR', error: error.message };
@@ -89,12 +109,12 @@ async function getOrder(orderId) {
 
 // ============= AUTH =============
 async function getAccessToken() {
-  const response = await fetch(`${process.env.PINELABS_BASE_URL}/oauth/token`, {
+  const response = await fetch(`${BASE_URL}/oauth/token`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      client_id: process.env.PINELABS_CLIENT_ID,
-      client_secret: process.env.PINELABS_CLIENT_SECRET,
+      client_id: process.env.PINE_LABS_API_KEY || process.env.PINELABS_CLIENT_ID,
+      client_secret: process.env.PINE_LABS_API_SECRET || process.env.PINELABS_CLIENT_SECRET,
       grant_type: 'client_credentials',
     }),
   });
@@ -195,6 +215,7 @@ function mockCreateOrder(orderData) {
     status: 'CREATED',
     amount: orderData.amount,
     redirectUrl: `https://checkout-sandbox.pluralonline.com/pay/${orderId}`,
+    callbackUrl: orderData.callbackUrl || CALLBACK_URL,
     message: 'Order created successfully via Pine Labs Agent Toolkit',
     reasoning: `Created order ${orderId} for ₹${orderData.amount} with ${orderData.items?.length || 0} items. Pine Labs hosted checkout URL generated.`,
   };
